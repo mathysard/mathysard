@@ -1,8 +1,8 @@
 ## Bonjour 👋
 
-Je m'appelle Mathys, je suis un développeur web full stack avec une préférence pour le backend.
+Je m'appelle Mathys, je suis un développeur web full-stack avec une préférence pour le back-end.
 
-Les technologies que j'utilise le plus sont ReactJS, Typescript, TailwindCSS, Symfony et MySQL.
+Les technologies que j'utilise le plus sont React, Typescript, TailwindCSS, Symfony et MySQL.
 
 J'aime beaucoup coder, que ce soit sur des projets spontanés ou analysés de fond en comble. Je code pour passer le temps et m'améliorer de jour en jour.
 
