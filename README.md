@@ -1,4 +1,10 @@
-## Hi there 👋
+## Bonjour 👋
+
+Je m'appelle Mathys, je suis un développeur web full stack avec une préférence pour le backend.
+
+Les technologies que j'utilise le plus sont ReactJS, Typescript, TailwindCSS, Symfony et MySQL.
+
+J'aime beaucoup coder, que ce soit sur des projets spontanés ou analysés de fond en comble. Je code pour passer le temps et m'améliorer de jour en jour.
 
 <!--
 **mathysard/mathysard** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
