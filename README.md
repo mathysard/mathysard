@@ -1,6 +1,6 @@
 ## Bonjour 👋
 
-Je m'appelle Mathys, j'ai 19 ans, et je suis un développeur web full-stack avec une préférence pour le back-end.
+Je m'appelle Mathys, j'ai 20 ans, et je suis un développeur web full-stack avec une préférence pour le back-end.
 
 Les technologies que j'utilise le plus sont React, Typescript, TailwindCSS, Symfony et MySQL.
 
